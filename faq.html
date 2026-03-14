@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | FableSquare</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Space Background -->
+    <canvas id="space-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                <span class="logo-accent">Fable</span>Square
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="services.html" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="case-studies.html" class="nav__link">Case Studies</a></li>
+                    <li class="nav__item"><a href="careers.html" class="nav__link">Careers</a></li>
+                    <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+                    <li class="nav__item"><a href="faq.html" class="nav__link active-link">FAQ</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class='bx bx-x'></i>
+                </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-grid-alt'></i>
+            </div>
+            
+            <!-- Desktop CTA -->
+            <a href="#" class="btn btn--nav magnetic-btn modal-btn">Get In Touch</a>
+        </nav>
+    </header>
+
+    <main class="main" style="padding-top: 100px; min-height: 80vh;">
+        <!-- FAQ SECTION -->
+        <section class="faq section" id="faq">
+            <div class="container">
+                <h2 class="section__title center reveal">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                
+                <div class="faq__container grid reveal delay-1" style="max-width: 800px; margin: 3rem auto 0; gap: 1.5rem;">
+                    
+                    <div class="service__card" style="padding: 2rem;">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">How can a digital marketing agency help you grow your business?</h3>
+                        <p style="color: var(--text-color-light); font-size: 0.95rem;">Digital marketing agency can improve your visibility online and brand awareness, attract new audiences, improve your sales, and expand your market. We employ various methods and tools to put up your products and services on several platforms, including search engines and social media.</p>
+                    </div>
+
+                    <div class="service__card" style="padding: 2rem;">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">What is the difference between digital marketing and traditional marketing?</h3>
+                        <p style="color: var(--text-color-light); font-size: 0.95rem;">Traditional marketing uses flyers, billboards, TV ads, print ads, etc. Digital marketing refers to promoting products and services over online platforms, such as Google, social media, YouTube, etc.</p>
+                    </div>
+
+                    <div class="service__card" style="padding: 2rem;">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">Does your digital marketing agency cater to businesses outside Bangalore?</h3>
+                        <p style="color: var(--text-color-light); font-size: 0.95rem;">FableSquare is the best digital marketing agency Bangalore. But we serve businesses based elsewhere, beyond Bangalore. Our track record encompasses companies across the country. Further, our clientele base extends from the US to Singapore.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__container container grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">
+                    <span class="logo-accent">Fable</span>Square
+                </a>
+                <p class="footer__description">
+                    We believe that marketing should lead to positive influence, and influence should lead to action.
+                </p>
+                <div class="footer__socials">
+                    <a href="https://www.facebook.com/fablesquare" class="footer__social"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://www.instagram.com/fablesquare_india/" class="footer__social"><i class='bx bxl-instagram'></i></a>
+                    <a href="https://twitter.com/fablesquare" class="footer__social"><i class='bx bxl-twitter'></i></a>
+                    <a href="https://www.linkedin.com/company/fablesquare/" class="footer__social"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Digital Marketing</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">SEO Company Bangalore</a></li>
+                    <li><a href="#" class="footer__link">Social Media Marketing</a></li>
+                    <li><a href="#" class="footer__link">Pay Per Click Services</a></li>
+                    <li><a href="#" class="footer__link">Email Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Design & Web</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">Website Design Agency</a></li>
+                    <li><a href="#" class="footer__link">Video Creation</a></li>
+                    <li><a href="#" class="footer__link">Powerpoint Design</a></li>
+                    <li><a href="#" class="footer__link">Logo/Branding Design</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer__content">
+                <h3 class="footer__title">Quick Links</h3>
+                <ul class="footer__links">
+                    <li><a href="about.html" class="footer__link">About Fablesquare</a></li>
+                    <li><a href="services.html" class="footer__link">Services</a></li>
+                    <li><a href="careers.html" class="footer__link">Careers</a></li>
+                    <li><a href="contact.html" class="footer__link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer__copy">Copyright © 2015-2022 FableSquare - Full-Service Digital Marketing Agency Bangalore. All Rights Reserved.</p>
+    </footer>
+
+    <!-- GET IN TOUCH MODAL -->
+    <div class="modal" id="get-in-touch-modal">
+        <div class="modal__content">
+            <i class='bx bx-x modal__close' id="modal-close"></i>
+            <h3 class="modal__title">Get In Touch <span class="gradient-text">Today</span></h3>
+            <form action="" class="contact__form">
+                <div class="form__group">
+                    <input type="text" class="form__input" placeholder="Your Name" required>
+                </div>
+                <div class="form__group">
+                    <input type="email" class="form__input" placeholder="Your Email" required>
+                </div>
+                <div class="form__group">
+                    <input type="text" class="form__input" placeholder="Phone Number" required>
+                </div>
+                <div class="form__group">
+                    <textarea cols="30" rows="4" class="form__input" placeholder="How can we help?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block magnetic-btn">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MAIN JS -->
+    <script src="script.js"></script>
+</body>
+</html>

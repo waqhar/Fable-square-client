@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | FableSquare</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Space Background -->
+    <canvas id="space-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                <span class="logo-accent">Fable</span>Square
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="services.html" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="case-studies.html" class="nav__link">Case Studies</a></li>
+                    <li class="nav__item"><a href="careers.html" class="nav__link active-link">Careers</a></li>
+                    <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+                    <li class="nav__item"><a href="faq.html" class="nav__link">FAQ</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class='bx bx-x'></i>
+                </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-grid-alt'></i>
+            </div>
+            
+            <!-- Desktop CTA -->
+            <a href="#" class="btn btn--nav magnetic-btn modal-btn">Get In Touch</a>
+        </nav>
+    </header>
+
+    <main class="main" style="padding-top: 100px; min-height: 80vh;">
+        <!-- CAREERS SECTION -->
+        <section class="careers section" id="careers">
+            <h2 class="section__title center reveal">we want you to <span class="gradient-text">join our team</span></h2>
+            <p class="section__subtitle center reveal">Open Positions at FableSquare</p>
+
+            <div class="portfolio__container container grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+                <!-- Role 1 -->
+                <div class="service__card reveal" style="padding: 2rem;">
+                    <h3 class="service__title gradient-text">Graphic Design</h3>
+                    <ul class="about__list" style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-color-light);">
+                        <li><i class='bx bx-chevron-right'></i> 0-3 years relevant work experience</li>
+                        <li><i class='bx bx-chevron-right'></i> A body of work which showcases design skills</li>
+                        <li><i class='bx bx-chevron-right'></i> Skilled with Illustrator, Photoshop, After Effects</li>
+                        <li><i class='bx bx-chevron-right'></i> Social Media, Illustration, Video skills are a plus</li>
+                    </ul>
+                </div>
+                <!-- Role 2 -->
+                <div class="service__card reveal delay-1" style="padding: 2rem;">
+                    <h3 class="service__title gradient-text">Content Writing / Ad Copywriting</h3>
+                    <ul class="about__list" style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-color-light);">
+                        <li><i class='bx bx-chevron-right'></i> 0-3 years relevant work experience</li>
+                        <li><i class='bx bx-chevron-right'></i> A body of work which showcases content skills</li>
+                        <li><i class='bx bx-chevron-right'></i> Social Media + Digital Knowledge is a plus</li>
+                    </ul>
+                </div>
+                <!-- Role 3 -->
+                <div class="service__card reveal delay-2" style="padding: 2rem;">
+                    <h3 class="service__title gradient-text">Management / Client Lead</h3>
+                    <ul class="about__list" style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-color-light);">
+                        <li><i class='bx bx-chevron-right'></i> 1-3 years relevant work experience</li>
+                        <li><i class='bx bx-chevron-right'></i> Manage all brand engagements & campaigns</li>
+                        <li><i class='bx bx-chevron-right'></i> Basic Knowledge of Social Media + Digital Marketing</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__container container grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">
+                    <span class="logo-accent">Fable</span>Square
+                </a>
+                <p class="footer__description">
+                    We believe that marketing should lead to positive influence, and influence should lead to action.
+                </p>
+                <div class="footer__socials">
+                    <a href="https://www.facebook.com/fablesquare" class="footer__social"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://www.instagram.com/fablesquare_india/" class="footer__social"><i class='bx bxl-instagram'></i></a>
+                    <a href="https://twitter.com/fablesquare" class="footer__social"><i class='bx bxl-twitter'></i></a>
+                    <a href="https://www.linkedin.com/company/fablesquare/" class="footer__social"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Digital Marketing</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">SEO Company Bangalore</a></li>
+                    <li><a href="#" class="footer__link">Social Media Marketing</a></li>
+                    <li><a href="#" class="footer__link">Pay Per Click Services</a></li>
+                    <li><a href="#" class="footer__link">Email Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Design & Web</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">Website Design Agency</a></li>
+                    <li><a href="#" class="footer__link">Video Creation</a></li>
+                    <li><a href="#" class="footer__link">Powerpoint Design</a></li>
+                    <li><a href="#" class="footer__link">Logo/Branding Design</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer__content">
+                <h3 class="footer__title">Quick Links</h3>
+                <ul class="footer__links">
+                    <li><a href="about.html" class="footer__link">About Fablesquare</a></li>
+                    <li><a href="services.html" class="footer__link">Services</a></li>
+                    <li><a href="careers.html" class="footer__link">Careers</a></li>
+                    <li><a href="contact.html" class="footer__link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer__copy">Copyright © 2015-2022 FableSquare - Full-Service Digital Marketing Agency Bangalore. All Rights Reserved.</p>
+    </footer>
+
+    <!-- GET IN TOUCH MODAL -->
+    <div class="modal" id="get-in-touch-modal">
+        <div class="modal__content">
+            <i class='bx bx-x modal__close' id="modal-close"></i>
+            <h3 class="modal__title">Get In Touch <span class="gradient-text">Today</span></h3>
+            <form action="" class="contact__form">
+                <div class="form__group">
+                    <input type="text" class="form__input" placeholder="Your Name" required>
+                </div>
+                <div class="form__group">
+                    <input type="email" class="form__input" placeholder="Your Email" required>
+                </div>
+                <div class="form__group">
+                    <input type="text" class="form__input" placeholder="Phone Number" required>
+                </div>
+                <div class="form__group">
+                    <textarea cols="30" rows="4" class="form__input" placeholder="How can we help?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block magnetic-btn">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MAIN JS -->
+    <script src="script.js"></script>
+</body>
+</html>

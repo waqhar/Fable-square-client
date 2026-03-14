@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FableSquare | A Full-Service Digital Marketing Agency</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Space Background -->
+    <canvas id="space-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="logo-accent">Fable</span>Square
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="services.html" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="case-studies.html" class="nav__link">Case Studies</a></li>
+                    <li class="nav__item"><a href="careers.html" class="nav__link">Careers</a></li>
+                    <li class="nav__item"><a href="blog.html" class="nav__link">Blog</a></li>
+                    <li class="nav__item"><a href="faq.html" class="nav__link">FAQ</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class='bx bx-x'></i>
+                </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-grid-alt'></i>
+            </div>
+            
+            <!-- Desktop CTA -->
+            <a href="#" class="btn btn--nav magnetic-btn modal-btn">Get In Touch</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- HERO SECTION -->
+        <section class="home" id="home">
+            <div class="home__container container">
+                <div class="home__data">
+                    <!-- Eyebrow tag -->
+                    <div class="home__eyebrow reveal">
+                        <span></span> Full-Service Digital Marketing Agency
+                    </div>
+                    <h1 class="home__title reveal">
+                        We Make<br><span class="gradient-text">Brands That</span><br>Matter.
+                    </h1>
+                    <p class="home__description reveal delay-1">
+                        From content creation to digital campaigns, brand strategy to full-scale execution — we do everything marketing, all under one roof.
+                    </p>
+                    <div class="home__buttons reveal delay-2">
+                        <a href="services.html" class="btn btn--primary magnetic-btn">Explore Services</a>
+                        <a href="about.html" class="btn btn--secondary magnetic-btn">What Makes Us Different</a>
+                    </div>
+                    <!-- Stats Row -->
+                    <div class="home__stats reveal">
+                        <div class="home__stat">
+                            <span class="home__stat-number">500+</span>
+                            <span class="home__stat-label">Projects Delivered</span>
+                        </div>
+                        <div class="home__stat">
+                            <span class="home__stat-number">200+</span>
+                            <span class="home__stat-label">Happy Clients</span>
+                        </div>
+                        <div class="home__stat">
+                            <span class="home__stat-number">8+</span>
+                            <span class="home__stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Abstract Glow Shapes -->
+                <div class="home__shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+
+                <!-- LEFT: Text Content -->
+                <div class="about__data reveal">
+                    <div class="section__tag">&#9670; Who We Are</div>
+                    <h2 class="about__heading">
+                        What Makes Us <span class="gradient-text">Different.</span>
+                    </h2>
+                    <p class="about__description">
+                        We believe that marketing should lead to positive influence — and influence should lead to action. We delve deep, establishing a real connection to understand your brand, your audience, and how to move them.
+                    </p>
+
+                    <!-- Feature pills -->
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <i class='bx bx-check-shield'></i>
+                            <span>Digital Marketing Agency</span>
+                        </div>
+                        <div class="about__feature">
+                            <i class='bx bx-brush'></i>
+                            <span>Creative &amp; Design Agency</span>
+                        </div>
+                        <div class="about__feature">
+                            <i class='bx bx-bar-chart-alt-2'></i>
+                            <span>Social Media Marketing</span>
+                        </div>
+                        <div class="about__feature">
+                            <i class='bx bx-trending-up'></i>
+                            <span>Performance &amp; Growth</span>
+                        </div>
+                    </div>
+
+                    <!-- Stats row -->
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <span class="about__stat-num">500<span class="about__stat-plus">+</span></span>
+                            <span class="about__stat-label">Projects Delivered</span>
+                        </div>
+                        <div class="about__divider"></div>
+                        <div class="about__stat">
+                            <span class="about__stat-num">200<span class="about__stat-plus">+</span></span>
+                            <span class="about__stat-label">Happy Clients</span>
+                        </div>
+                        <div class="about__divider"></div>
+                        <div class="about__stat">
+                            <span class="about__stat-num">8<span class="about__stat-plus">+</span></span>
+                            <span class="about__stat-label">Years</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Visual Cards -->
+                <div class="about__graphic reveal delay-1">
+                    <div class="about__card-stack">
+                        <!-- Top card -->
+                        <div class="about__card about__card--primary">
+                            <i class='bx bx-globe'></i>
+                            <div>
+                                <h4>One Agency, Many Avatars.</h4>
+                                <p>Full-service: strategy, content, design, performance — all under one roof.</p>
+                            </div>
+                        </div>
+                        <!-- Middle card -->
+                        <div class="about__card about__card--secondary">
+                            <i class='bx bx-map-pin'></i>
+                            <div>
+                                <h4>Based in Bangalore, India</h4>
+                                <p>Established June 2015. Top-ranking digital marketing agency in Bangalore.</p>
+                            </div>
+                        </div>
+                        <!-- Bottom badge -->
+                        <div class="about__badge-row">
+                            <div class="about__badge"><i class='bx bx-star'></i> Top Ranked Agency</div>
+                            <div class="about__badge"><i class='bx bx-award'></i> Est. 2015</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CLIENTS / BRANDS SECTION -->
+        <section class="clients">
+            <div class="container">
+                <p class="clients__subtitle reveal">Trusted by Brands Across Industries</p>
+                <div class="clients__grid reveal">
+                    <div class="client__logo">Mia Bella</div>
+                    <div class="client__logo">Bangalore Mirror</div>
+                    <div class="client__logo">Manipal Hospitals</div>
+                    <div class="client__logo">Century Ply</div>
+                    <div class="client__logo">Whiskin</div>
+                    <div class="client__logo">Sangeetha Mobiles</div>
+                    <div class="client__logo">Melorra</div>
+                    <div class="client__logo">Pratilipi</div>
+                    <div class="client__logo">Vedant Fashion</div>
+                    <div class="client__logo">FabHotels</div>
+                    <div class="client__logo">Prestige Group</div>
+                    <div class="client__logo">Nua Woman</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services section" id="services">
+            <h2 class="section__title center reveal">TYPES OF MARKETING <span class="gradient-text">CAMPAIGNS</span></h2>
+            <p class="section__subtitle center reveal">Comprehensive digital services for modern businesses</p>
+
+            <div class="services__container container grid">
+                <div class="service__card reveal">
+                    <i class='bx bx-pen service__icon'></i>
+                    <h3 class="service__title">Content</h3>
+                </div>
+                <div class="service__card reveal delay-1">
+                    <i class='bx bx-palette service__icon'></i>
+                    <h3 class="service__title">Design</h3>
+                </div>
+                <div class="service__card reveal delay-2">
+                    <i class='bx bx-rocket service__icon'></i>
+                    <h3 class="service__title">Digital Marketing</h3>
+                </div>
+                <div class="service__card reveal">
+                    <i class='bx bx-share-alt service__icon'></i>
+                    <h3 class="service__title">Social Media Marketing</h3>
+                </div>
+                <div class="service__card reveal delay-1">
+                    <i class='bx bx-laptop service__icon'></i>
+                    <h3 class="service__title">Website Design</h3>
+                </div>
+                <div class="service__card reveal delay-2">
+                    <i class='bx bx-pie-chart-alt-2 service__icon'></i>
+                    <h3 class="service__title">Digital Advertising</h3>
+                </div>
+                <div class="service__card reveal">
+                    <i class='bx bx-slideshow service__icon'></i>
+                    <h3 class="service__title">Presentation Design</h3>
+                </div>
+                <div class="service__card reveal delay-1">
+                    <i class='bx bx-video service__icon'></i>
+                    <h3 class="service__title">Video Creation</h3>
+                </div>
+                <div class="service__card reveal delay-2">
+                    <i class='bx bx-user-pin service__icon'></i>
+                    <h3 class="service__title">Personal Branding</h3>
+                </div>
+                <div class="service__card reveal">
+                    <i class='bx bx-group service__icon'></i>
+                    <h3 class="service__title">Public Relations</h3>
+                </div>
+                <div class="service__card reveal delay-1">
+                    <i class='bx bx-star service__icon'></i>
+                    <h3 class="service__title">Influencer Marketing</h3>
+                </div>
+                <div class="service__card reveal delay-2">
+                    <i class='bx bx-shape-triangle service__icon'></i>
+                    <h3 class="service__title">Branding</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAREERS SECTION (Instead of Portfolio) -->
+        <section class="careers section" id="careers">
+            <h2 class="section__title center reveal">we want you to <span class="gradient-text">join our team</span></h2>
+            <p class="section__subtitle center reveal">Open Positions at FableSquare</p>
+
+            <div class="portfolio__container container grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+                <!-- Role 1 -->
+                <div class="service__card reveal" style="padding: 2rem;">
+                    <h3 class="service__title gradient-text">Graphic Design</h3>
+                    <ul class="about__list" style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-color-light);">
+                        <li><i class='bx bx-chevron-right'></i> 0-3 years relevant work experience</li>
+                        <li><i class='bx bx-chevron-right'></i> A body of work which showcases design skills</li>
+                        <li><i class='bx bx-chevron-right'></i> Skilled with Illustrator, Photoshop, After Effects</li>
+                        <li><i class='bx bx-chevron-right'></i> Social Media, Illustration, Video skills are a plus</li>
+                    </ul>
+                </div>
+                <!-- Role 2 -->
+                <div class="service__card reveal delay-1" style="padding: 2rem;">
+                    <h3 class="service__title gradient-text">Content Writing / Ad Copywriting</h3>
+                    <ul class="about__list" style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-color-light);">
+                        <li><i class='bx bx-chevron-right'></i> 0-3 years relevant work experience</li>
+                        <li><i class='bx bx-chevron-right'></i> A body of work which showcases content skills</li>
+                        <li><i class='bx bx-chevron-right'></i> Social Media + Digital Knowledge is a plus</li>
+                    </ul>
+                </div>
+                <!-- Role 3 -->
+                <div class="service__card reveal delay-2" style="padding: 2rem;">
+                    <h3 class="service__title gradient-text">Management / Client Lead</h3>
+                    <ul class="about__list" style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-color-light);">
+                        <li><i class='bx bx-chevron-right'></i> 1-3 years relevant work experience</li>
+                        <li><i class='bx bx-chevron-right'></i> Manage all brand engagements & campaigns</li>
+                        <li><i class='bx bx-chevron-right'></i> Basic Knowledge of Social Media + Digital Marketing</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION (Instead of Testimonials module but using same styling format) -->
+        <section class="faq section" id="faq" style="background: var(--bg-color-alt);">
+            <div class="container">
+                <h2 class="section__title center reveal">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                
+                <div class="faq__container grid reveal delay-1" style="max-width: 800px; margin: 3rem auto 0; gap: 1.5rem;">
+                    
+                    <div class="service__card" style="padding: 2rem;">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">How can a digital marketing agency help you grow your business?</h3>
+                        <p style="color: var(--text-color-light); font-size: 0.95rem;">Digital marketing agency can improve your visibility online and brand awareness, attract new audiences, improve your sales, and expand your market. We employ various methods and tools to put up your products and services on several platforms, including search engines and social media.</p>
+                    </div>
+
+                    <div class="service__card" style="padding: 2rem;">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">What is the difference between digital marketing and traditional marketing?</h3>
+                        <p style="color: var(--text-color-light); font-size: 0.95rem;">Traditional marketing uses flyers, billboards, TV ads, print ads, etc. Digital marketing refers to promoting products and services over online platforms, such as Google, social media, YouTube, etc.</p>
+                    </div>
+
+                    <div class="service__card" style="padding: 2rem;">
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">Does your digital marketing agency cater to businesses outside Bangalore?</h3>
+                        <p style="color: var(--text-color-light); font-size: 0.95rem;">FableSquare is the best digital marketing agency Bangalore. But we serve businesses based elsewhere, beyond Bangalore. Our track record encompasses companies across the country. Further, our clientele base extends from the US to Singapore.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM SECTION -->
+        <section class="section" id="team" style="background: var(--bg-color-alt); border-top: 1px solid var(--border-color);">
+            <div class="container">
+                <h2 class="section__title center reveal">Meet the <span class="gradient-text">Founders</span></h2>
+                <p class="section__subtitle center reveal">The visionaries who built FableSquare from the ground up.</p>
+
+                <div class="team__container grid reveal">
+                    <!-- Founder 1 -->
+                    <div class="team__card">
+                        <div class="team__avatar">MK</div>
+                        <h3 class="team__name">Mangal Karnad</h3>
+                        <p class="team__role">Co-founder · Marketing Strategy &amp; Sales</p>
+                        <p class="team__bio">A visionary marketer with deep expertise in brand strategy, campaign planning, and client relationship management. Mangal leads FableSquare's strategic direction and business growth.</p>
+                        <div class="team__socials">
+                            <a href="https://www.facebook.com/mangal.karnad" class="team__social" target="_blank"><i class='bx bxl-facebook'></i></a>
+                            <a href="https://twitter.com/mdkarnad" class="team__social" target="_blank"><i class='bx bxl-twitter'></i></a>
+                            <a href="https://www.linkedin.com/in/mangal-d-karnad/" class="team__social" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                            <a href="https://www.instagram.com/mangalfablesquare/" class="team__social" target="_blank"><i class='bx bxl-instagram'></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Founder 2 -->
+                    <div class="team__card">
+                        <div class="team__avatar">MB</div>
+                        <h3 class="team__name">Mayur Bhat</h3>
+                        <p class="team__role">Co-founder · Marketing &amp; Design</p>
+                        <p class="team__bio">An award-winning creative director who blends art and strategy to craft stunning brand identities. Mayur oversees all creative output and ensures every campaign resonates visually.</p>
+                        <div class="team__socials">
+                            <a href="https://www.facebook.com/Mayur.ub" class="team__social" target="_blank"><i class='bx bxl-facebook'></i></a>
+                            <a href="https://twitter.com/ubmayur" class="team__social" target="_blank"><i class='bx bxl-twitter'></i></a>
+                            <a href="https://www.linkedin.com/in/mayur-bhat/" class="team__social" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                            <a href="https://www.instagram.com/" class="team__social" target="_blank"><i class='bx bxl-instagram'></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Founder 3 -->
+                    <div class="team__card">
+                        <div class="team__avatar">KB</div>
+                        <h3 class="team__name">Kedar Bhat</h3>
+                        <p class="team__role">Co-founder · Content &amp; Social Media</p>
+                        <p class="team__bio">A content strategist and storytelling enthusiast who has crafted thousands of brand narratives. Kedar drives FableSquare's content engine and social media presence.</p>
+                        <div class="team__socials">
+                            <a href="https://www.facebook.com/kedar.bhat.5" class="team__social" target="_blank"><i class='bx bxl-facebook'></i></a>
+                            <a href="https://twitter.com/kedarunbound" class="team__social" target="_blank"><i class='bx bxl-twitter'></i></a>
+                            <a href="https://www.linkedin.com/in/kedar-u-bhat/" class="team__social" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                            <a href="https://www.instagram.com/" class="team__social" target="_blank"><i class='bx bxl-instagram'></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section" id="contact">
+            <div class="contact__container container grid">
+                <div class="contact__info reveal">
+                    <h2 class="section__title">Let's Start Something <span class="gradient-text">AMAZING.</span></h2>
+                    <p class="about__description">Strategy Consultation • Request for Proposal • Exploring partnership</p>
+                    
+                    <div class="contact__details">
+                        <div class="contact__item">
+                            <i class='bx bx-phone'></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+919902016165</p>
+                            </div>
+                        </div>
+                        <div class="contact__item">
+                            <i class='bx bx-envelope'></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@fablesquare.com</p>
+                            </div>
+                        </div>
+                        <div class="contact__item">
+                            <i class='bx bx-map'></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>FableSquare Business Services LLP<br>002, Vineyard Jasmine, 10th St, Chikka Nanjunda Reddy Layout, Bank Avenue, Nanjappa Garden, Horamavu, Bengaluru, Karnataka 560043</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__form-container reveal delay-1">
+                    <form action="" class="contact__form" id="contact-form">
+                        <h3 style="margin-bottom: 1.5rem; color: #fff;">Say Hello!</h3>
+                        <div class="form__group">
+                            <input type="text" id="name" class="form__input" placeholder="Your Name">
+                            <span class="form__error">Name is required</span>
+                        </div>
+                        <div class="form__group">
+                            <input type="email" id="email" class="form__input" placeholder="Your Email">
+                            <span class="form__error">Valid email is required</span>
+                        </div>
+                        <div class="form__group">
+                            <input type="text" id="subject" class="form__input" placeholder="Interested In (e.g., SEO, Website Design)">
+                        </div>
+                        <div class="form__group">
+                            <textarea id="message" cols="30" rows="5" class="form__input" placeholder="Your Message"></textarea>
+                            <span class="form__error">Message is required</span>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--block">Send Request <i class='bx bx-send'></i></button>
+                        <p class="form__success-message" id="success-message">Message sent successfully!</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__container container grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">
+                    <span class="logo-accent">Fable</span>Square
+                </a>
+                <p class="footer__description">
+                    We believe that marketing should lead to positive influence, and influence should lead to action.
+                </p>
+                <div class="footer__socials">
+                    <a href="https://www.facebook.com/fablesquare" class="footer__social"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://www.instagram.com/fablesquare_india/" class="footer__social"><i class='bx bxl-instagram'></i></a>
+                    <a href="https://twitter.com/fablesquare" class="footer__social"><i class='bx bxl-twitter'></i></a>
+                    <a href="https://www.linkedin.com/company/fablesquare/" class="footer__social"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Digital Marketing</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">SEO Company Bangalore</a></li>
+                    <li><a href="#" class="footer__link">Social Media Marketing</a></li>
+                    <li><a href="#" class="footer__link">Pay Per Click Services</a></li>
+                    <li><a href="#" class="footer__link">Email Marketing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Design & Web</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">Website Design Agency</a></li>
+                    <li><a href="#" class="footer__link">Video Creation</a></li>
+                    <li><a href="#" class="footer__link">Powerpoint Design</a></li>
+                    <li><a href="#" class="footer__link">Logo/Branding Design</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer__content">
+                <h3 class="footer__title">Quick Links</h3>
+                <ul class="footer__links">
+                    <li><a href="about.html" class="footer__link">About Fablesquare</a></li>
+                    <li><a href="services.html" class="footer__link">Services</a></li>
+                    <li><a href="careers.html" class="footer__link">Careers</a></li>
+                    <li><a href="contact.html" class="footer__link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer__copy">Copyright © 2015-2022 FableSquare - Full-Service Digital Marketing Agency Bangalore. All Rights Reserved.</p>
+    </footer>
+
+    <!-- GET IN TOUCH MODAL -->
+    <div class="modal" id="get-in-touch-modal">
+        <div class="modal__content">
+            <i class='bx bx-x modal__close' id="modal-close"></i>
+            <h3 class="modal__title">Get In Touch <span class="gradient-text">Today</span></h3>
+            <form action="" class="contact__form">
+                <div class="form__group">
+                    <input type="text" class="form__input" placeholder="Your Name" required>
+                </div>
+                <div class="form__group">
+                    <input type="email" class="form__input" placeholder="Your Email" required>
+                </div>
+                <div class="form__group">
+                    <input type="text" class="form__input" placeholder="Phone Number" required>
+                </div>
+                <div class="form__group">
+                    <textarea cols="30" rows="4" class="form__input" placeholder="How can we help?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block magnetic-btn">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MAIN JS -->
+    <script src="script.js"></script>
+</body>
+</html>
